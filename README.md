@@ -1,7 +1,7 @@
 # MiTran Global — Imparting Positivity Masterclass
 
 A standalone one-page site for the **free** live masterclass for parents and teens
-(currently one evening — Fri 13 Nov 2026, 7:00–8:30 pm IST — in two parts: *Beneath “Fine”* and *From managing to supporting*).
+(currently one evening — Sat 26 Dec 2026, 7:00–8:30 pm IST — in two parts: *Beneath “Fine”* and *From managing to supporting*).
 
 Every **Register now** button (header, announcement bar, hero, benefits, facilitator,
 seat card, closing footer — 7 in total) goes to the MiTran Hub checkout:

@@ -104,21 +104,21 @@ const FAQ_PREPARE = {
   a: "Please keep a notebook and pen ready to take notes, ensure you have a stable internet connection, and join from a quiet, distraction-free environment.",
 };
 
-/* ─────────────── ONE DAY · Fri 13 Nov 2026 ─────────────── */
+/* ─────────────── ONE DAY · Sat 26 Dec 2026 ─────────────── */
 const ONE_DAY: EventCopy = {
   metaTitle: "Imparting Positivity Masterclass — Free Live Session for Parents & Teens | MiTran Global",
   metaDescription:
-    "Your teenager says “fine.” What are they not telling you? A free live online session for parents and teens with Vidyashankar Guru — Fri 13 Nov, 7–8:30 pm IST.",
+    "Your teenager says “fine.” What are they not telling you? A free live online session for parents and teens with Vidyashankar Guru — Sat 26 Dec, 7–8:30 pm IST.",
   navAgendaLabel: "Agenda",
   announcement: {
-    short: "Free live masterclass · Fri 13 Nov",
-    long: "Free live online masterclass · Fri 13 Nov · 7–8:30 pm IST · For parents & teens",
+    short: "Free live masterclass · Sat 26 Dec",
+    long: "Free live online masterclass · Sat 26 Dec · 7–8:30 pm IST · For parents & teens",
   },
   heroTagline: "Free live online session · 1 evening, 2 parts · For parents & teens (11⁠–⁠17)",
   heroSub:
     "One live session for parents and teens with Vidyashankar Guru on pressure, phones, silence and setbacks, and how to help your child without nagging, fighting or doing it all yourself.",
   heroMeta: [
-    { label: "Date", value: "Fri 13 Nov" },
+    { label: "Date", value: "Sat 26 Dec" },
     { label: "Time", value: "7:00–8:30 pm IST" },
     { label: "Place", value: "Live online" },
   ],
@@ -137,17 +137,17 @@ const ONE_DAY: EventCopy = {
     heading: "One free evening. Two shifts in how you see it.",
     sub: "The session for parents and teens runs in two parts, built on real situations families bring to us, with one thing to try the same night.",
   },
-  banner: { weekday: "Friday", day: "13", month: "Nov", time: "7:00–8:30 pm IST · Live online", pill: "One evening · Two parts" },
+  banner: { weekday: "Saturday", day: "26", month: "Dec", time: "7:00–8:30 pm IST · Live online", pill: "One evening · Two parts" },
   sessions: [
-    { ...PART_1, label: "Part 1", short: "Part 1", date: "Friday 13 November", time: "First half", weekday: "Friday", day: "13", month: "Nov" },
-    { ...PART_2, label: "Part 2", short: "Part 2", date: "Friday 13 November", time: "Second half", weekday: "Friday", day: "13", month: "Nov" },
+    { ...PART_1, label: "Part 1", short: "Part 1", date: "Saturday 26 December", time: "First half", weekday: "Saturday", day: "26", month: "Dec" },
+    { ...PART_2, label: "Part 2", short: "Part 2", date: "Saturday 26 December", time: "Second half", weekday: "Saturday", day: "26", month: "Dec" },
   ],
   seat: {
     sub: "One evening, two parts — what is really going on, then how to support it.",
-    passSub: "Live online session for parents & teens · Fri 13 November · 7:00–8:30 pm IST",
+    passSub: "Live online session for parents & teens · Sat 26 December · 7:00–8:30 pm IST",
     priceNote: "No fee to attend",
     includes: [
-      { title: "Live session · Fri 13 Nov", body: "7:00–8:30 pm IST · Live online" },
+      { title: "Live session · Sat 26 Dec", body: "7:00–8:30 pm IST · Live online" },
       { title: `Part 1 · ${PART_1.title}`, body: PART_1.question },
       { title: `Part 2 · ${PART_2.title}`, body: PART_2.question },
       ...SHARED_INCLUDES,

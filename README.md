@@ -20,22 +20,6 @@ https://hub.mitranglobal.com/web/checkout/6b1be39c9702ef07cf52e574
 
 Three.js and Zustand from the main site aren't needed on this page, so they are left out.
 
-## One-day or two-day event
-
-The page supports both formats. Open `lib/content.ts` and change one word near the top:
-
-```ts
-export const EVENT_FORMAT = "one-day" as EventFormat;   // or "two-day"
-```
-
-- **one-day** — one evening in two parts. The agenda shows a single date banner made from both
-  agenda photos (Part 1 / Part 2), then the two parts side by side.
-- **two-day** — two evenings. The agenda shows one row per evening, each with its own dated photo.
-
-Each format keeps its own dates and wording in the `ONE_DAY` and `TWO_DAY` blocks just below the
-switch (top bar, hero, agenda, registration card, FAQ, closing line, Google description). Update
-the dates in the block you are switching to, then push.
-
 ## Editing content
 
 **All copy, dates and links live in one file: `lib/content.ts`.**
@@ -63,10 +47,10 @@ export const images = {
 1. Gradient announcement bar + black header (logo · section links · Register now)
 2. Hero — rounded photo card, dot-eyebrow, headline, Register pill + Dates / Place / Time, event lock-up tile
 3. “Sound familiar?” — six parent situations on an always-moving row of image cards
-4. Black stats band — 2 evenings · 90 min · 25k+ trained
+4. Black stats band — 1 evening · 90 min · 25k+ trained
 5. “After the sessions” — the same six turned into positive outcomes (row moves the other way)
 6. Gold band — six take-home tools
-7. Agenda — Session 1 & 2 rows with day label, outline and date panel
+7. Agenda — date banner, then Part 1 and Part 2
 8. Facilitator — designation, five ✦ points, gold lock-up tile joined to a media panel
 9. Gold band — “Save your seat” pass card (price: FREE) with everything included
 10. FAQ accordion

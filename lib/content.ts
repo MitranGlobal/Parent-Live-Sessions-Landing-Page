@@ -12,7 +12,7 @@
  */
 
 export const REGISTER_URL =
-  "https://hub.mitranglobal.com/web/checkout/6af2e7f2c5ca420c1b3289ff";
+  "https://hub.mitranglobal.com/web/checkout/6b1be39c9702ef07cf52e574";
 
 export const LOGO_WHITE =
   "https://res.cloudinary.com/twteccae/image/upload/Logo_White_szjcqg.svg";

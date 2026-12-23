@@ -10,7 +10,7 @@
  */
 
 export const REGISTER_URL =
-  "https://hub.mitranglobal.com/web/checkout/6b1be39c9702ef07cf52e574";
+  "https://mitran-masterclass.vercel.app/";
 
 export const LOGO_WHITE =
   "https://res.cloudinary.com/twteccae/image/upload/Logo_White_szjcqg.svg";

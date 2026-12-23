@@ -12,7 +12,7 @@ type Props = {
 // Literal class names so Tailwind keeps them in the build.
 const variants = { light: "btn-light", dark: "btn-dark", gold: "btn-gold" } as const;
 
-/** Every "Register now" on the page goes to the MiTran Hub checkout. */
+/** Every "Register now" on the page goes to the masterclass registration form. */
 export default function RegisterButton({ size = "lg", variant = "light", className, label = brand.ctaLabel }: Props) {
   return (
     <a

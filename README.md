@@ -4,10 +4,10 @@ A standalone one-page site for the **free** live masterclass for parents and tee
 (currently one evening — Sat 26 Dec 2026, 7:00–8:30 pm IST — in two parts: *Beneath “Fine”* and *From managing to supporting*).
 
 Every **Register now** button (header, announcement bar, hero, benefits, facilitator,
-seat card, closing footer — 7 in total) goes to the MiTran Hub checkout:
+seat card, closing footer — 7 in total) goes to the masterclass registration form:
 
 ```
-https://hub.mitranglobal.com/web/checkout/6b1be39c9702ef07cf52e574
+https://mitran-masterclass.vercel.app/
 ```
 
 ## Stack (same as MiTranGlobalPage)

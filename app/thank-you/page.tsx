@@ -20,10 +20,10 @@ export default function ThankYou() {
     <main className="stage flex min-h-screen flex-col items-center justify-center px-5 py-16 text-center">
       <script dangerouslySetInnerHTML={{ __html: leadScript }} />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={LOGO_WHITE} alt="MiTran Global" className="h-16 w-auto" />
-      <h1 className="mt-10 text-display-1">Thank you! Your place is saved.</h1>
+            <img src={LOGO_WHITE} alt="MiTran Global" className="h-28 w-auto md:h-40" />
+      <h1 className="mt-10 text-display-1">Thank you! Your place is confirmed.</h1>
       <p className="mt-6 max-w-[48ch] text-lead">
-        We will send the Zoom link on WhatsApp before the masterclass on Saturday, 2 January 2027, 7:00 PM IST.
+        We will send the Zoom link on WhatsApp before the masterclass.
       </p>
     </main>
   );

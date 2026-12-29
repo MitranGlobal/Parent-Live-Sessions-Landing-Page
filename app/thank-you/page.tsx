@@ -6,13 +6,11 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-// Meta Lead event. Runs once per browser tab, so a refresh is not counted again.
+// Meta Lead event. Fires on every new visit, but not on a refresh.
 const leadScript = `
 (function(){
-  try {
-    if (sessionStorage.getItem('pls_lead_sent')) return;
-    sessionStorage.setItem('pls_lead_sent', '1');
-  } catch (e) {}
+  var nav = performance.getEntriesByType('navigation')[0];
+  if (nav && nav.type !== 'navigate') return;
   if (window.fbq) fbq('track', 'Lead', { content_name: 'Parent Live Session' });
 })();
 `;

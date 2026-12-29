@@ -30,6 +30,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           dangerouslySetInnerHTML={{
             __html: `
+            // Remove name, email and phone from the thank-you link before Meta reads it
+if(location.pathname.indexOf('/thank-you')===0&&location.search){
+var q=new URLSearchParams(location.search),keep=new URLSearchParams();
+q.forEach(function(v,k){if(k.indexOf('utm_')===0||k==='fbclid'||k==='gclid')keep.set(k,v)});
+var qs=keep.toString();history.replaceState(history.state,'',location.pathname+(qs?'?'+qs:''))}
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};

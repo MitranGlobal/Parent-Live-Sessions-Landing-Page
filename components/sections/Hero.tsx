@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { hero, images } from "@/lib/content";
 import RegisterButton from "@/components/ui/RegisterButton";
 import ArtPanel from "@/components/ui/ArtPanel";
@@ -15,9 +15,8 @@ const ease = [0.22, 1, 0.36, 1] as const;
  * and the black event lock-up tile in the bottom-right corner.
  */
 export default function Hero() {
-  const reduce = useReducedMotion();
   const up = (d: number) => ({
-    initial: reduce ? false : { opacity: 0, y: 26 },
+    initial: false as const,
     animate: { opacity: 1, y: 0 },
     transition: { duration: 0.9, ease, delay: d },
   });
@@ -35,7 +34,7 @@ export default function Hero() {
         {!images.hero && (
           <motion.span
             aria-hidden
-            initial={reduce ? false : { opacity: 0, scale: 0.96 }}
+            initial={false}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1.6, ease }}
             className="pointer-events-none absolute right-[-4%] top-[6%] select-none font-sans text-[clamp(9rem,30vw,30rem)] font-black leading-none tracking-[-0.08em] text-transparent [-webkit-text-stroke:1.5px_rgba(245,209,122,0.28)]"
@@ -83,7 +82,7 @@ export default function Hero() {
 
           {/* Event lock-up tile */}
           <motion.div
-            initial={reduce ? false : { opacity: 0, y: 30 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, ease, delay: 0.55 }}
             className="hidden shrink-0 rounded-[18px] bg-black px-10 py-10 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.9)] md:block"
